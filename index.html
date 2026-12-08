@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="icon" href="data:,">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RutaÓptima CDMX</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>RutaÓptima CDMX</h1>
+        <p>Optimización de recorridos en la red del Metro</p>
+    </header>
+
+    <main>
+
+        <section class="panel-control">
+
+            <h2>Planifica tu recorrido</h2>
+
+            <div class="grupo-estacion">
+
+                <h3 class="titulo-origen">
+                    <span class="punto-origen"></span>
+                    Origen
+                </h3>
+
+                <div class="campo">
+
+                    <label for="linea-origen">
+                        Línea de origen
+                    </label>
+
+                    <div class="selector-linea">
+
+                        <span id="color-origen"
+                              class="indicador-linea">—</span>
+
+                        <select id="linea-origen">
+                            <option value="">
+                                Seleccionar línea
+                            </option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="origen">
+                        Estación de origen
+                    </label>
+
+                    <select id="origen" disabled>
+                        <option value="">
+                            Selecciona primero una línea
+                        </option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="separador-estaciones"></div>
+
+            <div class="grupo-estacion">
+
+                <h3 class="titulo-destino">
+                    <span class="punto-destino"></span>
+                    Destino
+                </h3>
+
+                <div class="campo">
+
+                    <label for="linea-destino">
+                        Línea de destino
+                    </label>
+
+                    <div class="selector-linea">
+
+                        <span id="color-destino"
+                              class="indicador-linea">—</span>
+
+                        <select id="linea-destino">
+                            <option value="">
+                                Seleccionar línea
+                            </option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="destino">
+                        Estación de destino
+                    </label>
+
+                    <select id="destino" disabled>
+                        <option value="">
+                            Selecciona primero una línea
+                        </option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="botones">
+                <button id="calcular">
+                    Calcular ruta óptima
+                </button>
+
+                <button id="limpiar">
+                    Limpiar
+                </button>
+            </div>
+
+            <p id="mensaje" role="status"></p>
+
+        </section>
+
+        <section class="panel-resultados">
+
+            <h2>Resultado del recorrido</h2>
+
+            <div class="estadisticas">
+
+                <div class="tarjeta">
+                    <h3>Tiempo estimado</h3>
+                    <p id="tiempo-total">--</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Estaciones recorridas</h3>
+                    <p id="total-estaciones">--</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Transbordos</h3>
+                    <p id="total-transbordos">--</p>
+                </div>
+
+            </div>
+
+            
+<h3>Instrucciones de viaje</h3>
+
+<div id="instrucciones-viaje"
+     class="instrucciones-viaje">
+
+    <p class="instrucciones-vacias">
+        Calcula una ruta para consultar las
+        instrucciones de tu recorrido.
+    </p>
+
+</div>
+
+<details class="detalle-recorrido">
+
+    <summary>
+        Ver todas las estaciones del recorrido
+    </summary>
+
+    <div id="ruta-detallada">
+        Selecciona las estaciones para comenzar.
+    </div>
+
+</details>
+
+
+        </section>
+
+        <section class="panel-grafo">
+
+            <h2>Red del Metro de la CDMX</h2>
+
+            <div class="controles-grafo">
+
+                <button id="zoom-in">+</button>
+
+                <button id="zoom-out">−</button>
+
+                <button id="centrar">
+                    Centrar grafo
+                </button>
+
+            </div>
+
+            <div id="grafo"></div>
+
+            <div id="leyenda"></div>
+
+        </section>
+
+        <section class="panel-alternativas">
+
+            <h2>Comparación de rutas</h2>
+
+            <div id="rutas-alternativas">
+                No hay rutas calculadas.
+            </div>
+
+        </section>
+
+        <section class="panel-bitacora">
+
+            <details>
+
+                <summary>
+                    Bitácora del algoritmo de Dijkstra
+                </summary>
+
+                <div class="tabla-contenedor">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Iteración</th>
+                                <th>Vértice</th>
+                                <th>Estación</th>
+                                <th>Línea</th>
+                                <th>Tiempo acumulado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="bitacora"></tbody>
+
+                    </table>
+
+                </div>
+
+            </details>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>RutaÓptima CDMX</p>
+        <p>Proyecto de Construcción Matemática</p>
+        <p>Teoría de grafos y algoritmo de Dijkstra</p>
+    </footer>
+
+    <script src="dijkstra.js"></script>
+    <script src="grafo.js"></script>
+    <script src="floydWarshall.js"></script>
+    <script src="yen.js"></script>
+    <script src="validacion.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

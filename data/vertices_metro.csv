@@ -1,0 +1,196 @@
+CVE_EST,NOMBRE,LINEA,EST
+STC0101,Pantitlán,01,01
+STC0102,Zaragoza,01,02
+STC0103,Gomez Farías,01,03
+STC0104,Boulevard Puerto Aéreo,01,04
+STC0105,Balbuena,01,05
+STC0106,Moctezuma,01,06
+STC0107,San Lázaro,01,07
+STC0108,Candelaria,01,08
+STC0109,Merced,01,09
+STC0110,Pino Suárez,01,10
+STC0111,Isabel La Católica,01,11
+STC0112,Salto del Agua,01,12
+STC0113,Balderas,01,13
+STC0114,Cuauhtémoc,01,14
+STC0115,Insurgentes,01,15
+STC0116,Sevilla,01,16
+STC0117,Chapultepec,01,17
+STC0118,Juanacatlán,01,18
+STC0119,Tacubaya,01,19
+STC0120,Observatorio,01,20
+STC0201,Cuatro Caminos,02,01
+STC0202,Panteones,02,02
+STC0203,Tacuba,02,03
+STC0204,Cuitláhuac,02,04
+STC0205,Popotla,02,05
+STC0206,Colegio Militar,02,06
+STC0207,Normal,02,07
+STC0208,San Cosme,02,08
+STC0209,Revolución,02,09
+STC0210,Hidalgo,02,10
+STC0211,Bellas Artes,02,11
+STC0212,Allende,02,12
+STC0213,Zócalo/Tenochtitlan,02,13
+STC0214,Pino Suárez,02,14
+STC0215,San Antonio Abad,02,15
+STC0216,Chabacano,02,16
+STC0217,Viaducto,02,17
+STC0218,Xola,02,18
+STC0219,Villa de Cortés,02,19
+STC0220,Nativitas,02,20
+STC0221,Portales,02,21
+STC0222,Ermita,02,22
+STC0223,General Anaya,02,23
+STC0224,Tasqueña,02,24
+STC0301,Indios Verdes,03,01
+STC0302,Deportivo 18 de Marzo,03,02
+STC0303,Potrero,03,03
+STC0304,La Raza,03,04
+STC0305,Tlatelolco,03,05
+STC0306,Guerrero,03,06
+STC0307,Hidalgo,03,07
+STC0308,Juárez,03,08
+STC0309,Balderas,03,09
+STC0310,Niños Héroes/Poder Judicial CDMX,03,10
+STC0311,Hospital General,03,11
+STC0312,Centro Médico,03,12
+STC0313,Etiopía/Plaza de la Transparencia,03,13
+STC0314,Eugenia,03,14
+STC0315,División del Norte,03,15
+STC0316,Zapata,03,16
+STC0317,Coyoacán,03,17
+STC0318,Viveros/Derechos Humanos,03,18
+STC0319,Miguel Ángel de Quevedo,03,19
+STC0320,Copilco,03,20
+STC0321,Universidad,03,21
+STC0401,Santa Anita,04,01
+STC0402,Jamaica,04,02
+STC0403,Fray Servando,04,03
+STC0404,Candelaria,04,04
+STC0405,Morelos,04,05
+STC0406,Canal del Norte,04,06
+STC0407,Consulado,04,07
+STC0408,Bondojito,04,08
+STC0409,Talismán,04,09
+STC0410,Martín Carrera,04,10
+STC0501,Politécnico,05,01
+STC0502,Instituto del Petróleo,05,02
+STC0503,Autobuses del Norte,05,03
+STC0504,La Raza,05,04
+STC0505,Misterios,05,05
+STC0506,Valle Gómez,05,06
+STC0507,Consulado,05,07
+STC0508,Eduardo Molina,05,08
+STC0509,Aragón,05,09
+STC0510,Oceanía,05,10
+STC0511,Terminal Aérea,05,11
+STC0512,Hangares,05,12
+STC0513,Pantitlán,05,13
+STC0601,El Rosario,06,01
+STC0602,Tezozómoc,06,02
+STC0603,UAM Azcapotzalco,06,03
+STC0604,Ferrería/Arena Ciudad de México,06,04
+STC0605,Norte 45,06,05
+STC0606,Vallejo,06,06
+STC0607,Instituto del Petróleo,06,07
+STC0608,Lindavista,06,08
+STC0609,Deportivo 18 de Marzo,06,09
+STC0610,La Villa/Basílica,06,10
+STC0611,Martín Carrera,06,11
+STC0701,El Rosario,07,01
+STC0702,Aquiles Serdán,07,02
+STC0703,Camarones,07,03
+STC0704,Refinería,07,04
+STC0705,Tacuba,07,05
+STC0706,San Joaquín,07,06
+STC0707,Polanco,07,07
+STC0708,Auditorio,07,08
+STC0709,Constituyentes,07,09
+STC0710,Tacubaya,07,10
+STC0711,San Pedro de Los Pinos,07,11
+STC0712,San Antonio,07,12
+STC0713,Mixcoac,07,13
+STC0714,Barranca del Muerto,07,14
+STC0801,Garibaldi/Lagunilla,08,01
+STC0802,Bellas Artes,08,02
+STC0803,San Juan de Letrán,08,03
+STC0804,Salto del Agua,08,04
+STC0805,Doctores,08,05
+STC0806,Obrera,08,06
+STC0807,Chabacano,08,07
+STC0808,La Viga,08,08
+STC0809,Santa Anita,08,09
+STC0810,Coyuya,08,10
+STC0811,Iztacalco,08,11
+STC0812,Apatlaco,08,12
+STC0813,Aculco,08,13
+STC0814,Escuadrón 201,08,14
+STC0815,Atlalilco,08,15
+STC0816,Iztapalapa,08,16
+STC0817,Cerro de la Estrella,08,17
+STC0818,UAM-I,08,18
+STC0819,Constitución de 1917,08,19
+STC0901,Pantitlán,09,01
+STC0902,Puebla,09,02
+STC0903,Ciudad Deportiva,09,03
+STC0904,Velódromo,09,04
+STC0905,Mixhiuca,09,05
+STC0906,Jamaica,09,06
+STC0907,Chabacano,09,07
+STC0908,Lázaro Cárdenas,09,08
+STC0909,Centro Médico,09,09
+STC0910,Chilpancingo,09,10
+STC0911,Patriotismo,09,11
+STC0912,Tacubaya,09,12
+STC1201,Tláhuac,12,01
+STC1202,Tlaltenco,12,02
+STC1203,Zapotitlán,12,03
+STC1204,Nopalera,12,04
+STC1205,Olivos,12,05
+STC1206,Tezonco,12,06
+STC1207,Periferico Oriente,12,07
+STC1208,Calle 11,12,08
+STC1209,Lomas Estrella,12,09
+STC1210,San Andres Tomatlán,12,10
+STC1211,Culhuacán,12,11
+STC1212,Atlalilco,12,12
+STC1213,Mexicaltzingo,12,13
+STC1214,Ermita,12,14
+STC1215,Eje Central,12,15
+STC1216,Parque de los Venados,12,16
+STC1217,Zapata,12,17
+STC1218,Hospital 20 de Noviembre,12,18
+STC1219,Insurgentes Sur,12,19
+STC1220,Mixcoac,12,20
+STCLA01,Pantitlán,A,01
+STCLA02,Agrícola Oriental,A,02
+STCLA03,Canal de San Juan,A,03
+STCLA04,Tepalcates,A,04
+STCLA05,Guelatao,A,05
+STCLA06,Peñón Viejo,A,06
+STCLA07,Acatitla,A,07
+STCLA08,Santa Marta,A,08
+STCLA09,Los Reyes,A,09
+STCLA10,La Paz,A,10
+STCLB01,Buenavista,B,01
+STCLB02,Guerrero,B,02
+STCLB03,Garibaldi/Lagunilla,B,03
+STCLB04,Lagunilla,B,04
+STCLB05,Tepito,B,05
+STCLB06,Morelos,B,06
+STCLB07,San Lázaro,B,07
+STCLB08,Ricardo Flores Magón,B,08
+STCLB09,Romero Rubio,B,09
+STCLB10,Oceanía,B,10
+STCLB11,Deportivo Oceanía,B,11
+STCLB12,Bosque de Aragón,B,12
+STCLB13,Villa de Aragón,B,13
+STCLB14,Nezahualcóyotl,B,14
+STCLB15,Impulsora,B,15
+STCLB16,Río de los Remedios,B,16
+STCLB17,Múzquiz,B,17
+STCLB18,Ecatepec,B,18
+STCLB19,Olímpica,B,19
+STCLB20,Plaza Aragón,B,20
+STCLB21,Ciudad Azteca,B,21

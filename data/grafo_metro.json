@@ -1,0 +1,3571 @@
+{
+  "vertices": [
+    {
+      "id": "STC0101",
+      "estacion": "Pantitlán",
+      "linea": "01"
+    },
+    {
+      "id": "STC0102",
+      "estacion": "Zaragoza",
+      "linea": "01"
+    },
+    {
+      "id": "STC0103",
+      "estacion": "Gomez Farías",
+      "linea": "01"
+    },
+    {
+      "id": "STC0104",
+      "estacion": "Boulevard Puerto Aéreo",
+      "linea": "01"
+    },
+    {
+      "id": "STC0105",
+      "estacion": "Balbuena",
+      "linea": "01"
+    },
+    {
+      "id": "STC0106",
+      "estacion": "Moctezuma",
+      "linea": "01"
+    },
+    {
+      "id": "STC0107",
+      "estacion": "San Lázaro",
+      "linea": "01"
+    },
+    {
+      "id": "STC0108",
+      "estacion": "Candelaria",
+      "linea": "01"
+    },
+    {
+      "id": "STC0109",
+      "estacion": "Merced",
+      "linea": "01"
+    },
+    {
+      "id": "STC0110",
+      "estacion": "Pino Suárez",
+      "linea": "01"
+    },
+    {
+      "id": "STC0111",
+      "estacion": "Isabel La Católica",
+      "linea": "01"
+    },
+    {
+      "id": "STC0112",
+      "estacion": "Salto del Agua",
+      "linea": "01"
+    },
+    {
+      "id": "STC0113",
+      "estacion": "Balderas",
+      "linea": "01"
+    },
+    {
+      "id": "STC0114",
+      "estacion": "Cuauhtémoc",
+      "linea": "01"
+    },
+    {
+      "id": "STC0115",
+      "estacion": "Insurgentes",
+      "linea": "01"
+    },
+    {
+      "id": "STC0116",
+      "estacion": "Sevilla",
+      "linea": "01"
+    },
+    {
+      "id": "STC0117",
+      "estacion": "Chapultepec",
+      "linea": "01"
+    },
+    {
+      "id": "STC0118",
+      "estacion": "Juanacatlán",
+      "linea": "01"
+    },
+    {
+      "id": "STC0119",
+      "estacion": "Tacubaya",
+      "linea": "01"
+    },
+    {
+      "id": "STC0120",
+      "estacion": "Observatorio",
+      "linea": "01"
+    },
+    {
+      "id": "STC0201",
+      "estacion": "Cuatro Caminos",
+      "linea": "02"
+    },
+    {
+      "id": "STC0202",
+      "estacion": "Panteones",
+      "linea": "02"
+    },
+    {
+      "id": "STC0203",
+      "estacion": "Tacuba",
+      "linea": "02"
+    },
+    {
+      "id": "STC0204",
+      "estacion": "Cuitláhuac",
+      "linea": "02"
+    },
+    {
+      "id": "STC0205",
+      "estacion": "Popotla",
+      "linea": "02"
+    },
+    {
+      "id": "STC0206",
+      "estacion": "Colegio Militar",
+      "linea": "02"
+    },
+    {
+      "id": "STC0207",
+      "estacion": "Normal",
+      "linea": "02"
+    },
+    {
+      "id": "STC0208",
+      "estacion": "San Cosme",
+      "linea": "02"
+    },
+    {
+      "id": "STC0209",
+      "estacion": "Revolución",
+      "linea": "02"
+    },
+    {
+      "id": "STC0210",
+      "estacion": "Hidalgo",
+      "linea": "02"
+    },
+    {
+      "id": "STC0211",
+      "estacion": "Bellas Artes",
+      "linea": "02"
+    },
+    {
+      "id": "STC0212",
+      "estacion": "Allende",
+      "linea": "02"
+    },
+    {
+      "id": "STC0213",
+      "estacion": "Zócalo/Tenochtitlan",
+      "linea": "02"
+    },
+    {
+      "id": "STC0214",
+      "estacion": "Pino Suárez",
+      "linea": "02"
+    },
+    {
+      "id": "STC0215",
+      "estacion": "San Antonio Abad",
+      "linea": "02"
+    },
+    {
+      "id": "STC0216",
+      "estacion": "Chabacano",
+      "linea": "02"
+    },
+    {
+      "id": "STC0217",
+      "estacion": "Viaducto",
+      "linea": "02"
+    },
+    {
+      "id": "STC0218",
+      "estacion": "Xola",
+      "linea": "02"
+    },
+    {
+      "id": "STC0219",
+      "estacion": "Villa de Cortés",
+      "linea": "02"
+    },
+    {
+      "id": "STC0220",
+      "estacion": "Nativitas",
+      "linea": "02"
+    },
+    {
+      "id": "STC0221",
+      "estacion": "Portales",
+      "linea": "02"
+    },
+    {
+      "id": "STC0222",
+      "estacion": "Ermita",
+      "linea": "02"
+    },
+    {
+      "id": "STC0223",
+      "estacion": "General Anaya",
+      "linea": "02"
+    },
+    {
+      "id": "STC0224",
+      "estacion": "Tasqueña",
+      "linea": "02"
+    },
+    {
+      "id": "STC0301",
+      "estacion": "Indios Verdes",
+      "linea": "03"
+    },
+    {
+      "id": "STC0302",
+      "estacion": "Deportivo 18 de Marzo",
+      "linea": "03"
+    },
+    {
+      "id": "STC0303",
+      "estacion": "Potrero",
+      "linea": "03"
+    },
+    {
+      "id": "STC0304",
+      "estacion": "La Raza",
+      "linea": "03"
+    },
+    {
+      "id": "STC0305",
+      "estacion": "Tlatelolco",
+      "linea": "03"
+    },
+    {
+      "id": "STC0306",
+      "estacion": "Guerrero",
+      "linea": "03"
+    },
+    {
+      "id": "STC0307",
+      "estacion": "Hidalgo",
+      "linea": "03"
+    },
+    {
+      "id": "STC0308",
+      "estacion": "Juárez",
+      "linea": "03"
+    },
+    {
+      "id": "STC0309",
+      "estacion": "Balderas",
+      "linea": "03"
+    },
+    {
+      "id": "STC0310",
+      "estacion": "Niños Héroes/Poder Judicial CDMX",
+      "linea": "03"
+    },
+    {
+      "id": "STC0311",
+      "estacion": "Hospital General",
+      "linea": "03"
+    },
+    {
+      "id": "STC0312",
+      "estacion": "Centro Médico",
+      "linea": "03"
+    },
+    {
+      "id": "STC0313",
+      "estacion": "Etiopía/Plaza de la Transparencia",
+      "linea": "03"
+    },
+    {
+      "id": "STC0314",
+      "estacion": "Eugenia",
+      "linea": "03"
+    },
+    {
+      "id": "STC0315",
+      "estacion": "División del Norte",
+      "linea": "03"
+    },
+    {
+      "id": "STC0316",
+      "estacion": "Zapata",
+      "linea": "03"
+    },
+    {
+      "id": "STC0317",
+      "estacion": "Coyoacán",
+      "linea": "03"
+    },
+    {
+      "id": "STC0318",
+      "estacion": "Viveros/Derechos Humanos",
+      "linea": "03"
+    },
+    {
+      "id": "STC0319",
+      "estacion": "Miguel Ángel de Quevedo",
+      "linea": "03"
+    },
+    {
+      "id": "STC0320",
+      "estacion": "Copilco",
+      "linea": "03"
+    },
+    {
+      "id": "STC0321",
+      "estacion": "Universidad",
+      "linea": "03"
+    },
+    {
+      "id": "STC0401",
+      "estacion": "Santa Anita",
+      "linea": "04"
+    },
+    {
+      "id": "STC0402",
+      "estacion": "Jamaica",
+      "linea": "04"
+    },
+    {
+      "id": "STC0403",
+      "estacion": "Fray Servando",
+      "linea": "04"
+    },
+    {
+      "id": "STC0404",
+      "estacion": "Candelaria",
+      "linea": "04"
+    },
+    {
+      "id": "STC0405",
+      "estacion": "Morelos",
+      "linea": "04"
+    },
+    {
+      "id": "STC0406",
+      "estacion": "Canal del Norte",
+      "linea": "04"
+    },
+    {
+      "id": "STC0407",
+      "estacion": "Consulado",
+      "linea": "04"
+    },
+    {
+      "id": "STC0408",
+      "estacion": "Bondojito",
+      "linea": "04"
+    },
+    {
+      "id": "STC0409",
+      "estacion": "Talismán",
+      "linea": "04"
+    },
+    {
+      "id": "STC0410",
+      "estacion": "Martín Carrera",
+      "linea": "04"
+    },
+    {
+      "id": "STC0501",
+      "estacion": "Politécnico",
+      "linea": "05"
+    },
+    {
+      "id": "STC0502",
+      "estacion": "Instituto del Petróleo",
+      "linea": "05"
+    },
+    {
+      "id": "STC0503",
+      "estacion": "Autobuses del Norte",
+      "linea": "05"
+    },
+    {
+      "id": "STC0504",
+      "estacion": "La Raza",
+      "linea": "05"
+    },
+    {
+      "id": "STC0505",
+      "estacion": "Misterios",
+      "linea": "05"
+    },
+    {
+      "id": "STC0506",
+      "estacion": "Valle Gómez",
+      "linea": "05"
+    },
+    {
+      "id": "STC0507",
+      "estacion": "Consulado",
+      "linea": "05"
+    },
+    {
+      "id": "STC0508",
+      "estacion": "Eduardo Molina",
+      "linea": "05"
+    },
+    {
+      "id": "STC0509",
+      "estacion": "Aragón",
+      "linea": "05"
+    },
+    {
+      "id": "STC0510",
+      "estacion": "Oceanía",
+      "linea": "05"
+    },
+    {
+      "id": "STC0511",
+      "estacion": "Terminal Aérea",
+      "linea": "05"
+    },
+    {
+      "id": "STC0512",
+      "estacion": "Hangares",
+      "linea": "05"
+    },
+    {
+      "id": "STC0513",
+      "estacion": "Pantitlán",
+      "linea": "05"
+    },
+    {
+      "id": "STC0601",
+      "estacion": "El Rosario",
+      "linea": "06"
+    },
+    {
+      "id": "STC0602",
+      "estacion": "Tezozómoc",
+      "linea": "06"
+    },
+    {
+      "id": "STC0603",
+      "estacion": "UAM Azcapotzalco",
+      "linea": "06"
+    },
+    {
+      "id": "STC0604",
+      "estacion": "Ferrería/Arena Ciudad de México",
+      "linea": "06"
+    },
+    {
+      "id": "STC0605",
+      "estacion": "Norte 45",
+      "linea": "06"
+    },
+    {
+      "id": "STC0606",
+      "estacion": "Vallejo",
+      "linea": "06"
+    },
+    {
+      "id": "STC0607",
+      "estacion": "Instituto del Petróleo",
+      "linea": "06"
+    },
+    {
+      "id": "STC0608",
+      "estacion": "Lindavista",
+      "linea": "06"
+    },
+    {
+      "id": "STC0609",
+      "estacion": "Deportivo 18 de Marzo",
+      "linea": "06"
+    },
+    {
+      "id": "STC0610",
+      "estacion": "La Villa/Basílica",
+      "linea": "06"
+    },
+    {
+      "id": "STC0611",
+      "estacion": "Martín Carrera",
+      "linea": "06"
+    },
+    {
+      "id": "STC0701",
+      "estacion": "El Rosario",
+      "linea": "07"
+    },
+    {
+      "id": "STC0702",
+      "estacion": "Aquiles Serdán",
+      "linea": "07"
+    },
+    {
+      "id": "STC0703",
+      "estacion": "Camarones",
+      "linea": "07"
+    },
+    {
+      "id": "STC0704",
+      "estacion": "Refinería",
+      "linea": "07"
+    },
+    {
+      "id": "STC0705",
+      "estacion": "Tacuba",
+      "linea": "07"
+    },
+    {
+      "id": "STC0706",
+      "estacion": "San Joaquín",
+      "linea": "07"
+    },
+    {
+      "id": "STC0707",
+      "estacion": "Polanco",
+      "linea": "07"
+    },
+    {
+      "id": "STC0708",
+      "estacion": "Auditorio",
+      "linea": "07"
+    },
+    {
+      "id": "STC0709",
+      "estacion": "Constituyentes",
+      "linea": "07"
+    },
+    {
+      "id": "STC0710",
+      "estacion": "Tacubaya",
+      "linea": "07"
+    },
+    {
+      "id": "STC0711",
+      "estacion": "San Pedro de Los Pinos",
+      "linea": "07"
+    },
+    {
+      "id": "STC0712",
+      "estacion": "San Antonio",
+      "linea": "07"
+    },
+    {
+      "id": "STC0713",
+      "estacion": "Mixcoac",
+      "linea": "07"
+    },
+    {
+      "id": "STC0714",
+      "estacion": "Barranca del Muerto",
+      "linea": "07"
+    },
+    {
+      "id": "STC0801",
+      "estacion": "Garibaldi/Lagunilla",
+      "linea": "08"
+    },
+    {
+      "id": "STC0802",
+      "estacion": "Bellas Artes",
+      "linea": "08"
+    },
+    {
+      "id": "STC0803",
+      "estacion": "San Juan de Letrán",
+      "linea": "08"
+    },
+    {
+      "id": "STC0804",
+      "estacion": "Salto del Agua",
+      "linea": "08"
+    },
+    {
+      "id": "STC0805",
+      "estacion": "Doctores",
+      "linea": "08"
+    },
+    {
+      "id": "STC0806",
+      "estacion": "Obrera",
+      "linea": "08"
+    },
+    {
+      "id": "STC0807",
+      "estacion": "Chabacano",
+      "linea": "08"
+    },
+    {
+      "id": "STC0808",
+      "estacion": "La Viga",
+      "linea": "08"
+    },
+    {
+      "id": "STC0809",
+      "estacion": "Santa Anita",
+      "linea": "08"
+    },
+    {
+      "id": "STC0810",
+      "estacion": "Coyuya",
+      "linea": "08"
+    },
+    {
+      "id": "STC0811",
+      "estacion": "Iztacalco",
+      "linea": "08"
+    },
+    {
+      "id": "STC0812",
+      "estacion": "Apatlaco",
+      "linea": "08"
+    },
+    {
+      "id": "STC0813",
+      "estacion": "Aculco",
+      "linea": "08"
+    },
+    {
+      "id": "STC0814",
+      "estacion": "Escuadrón 201",
+      "linea": "08"
+    },
+    {
+      "id": "STC0815",
+      "estacion": "Atlalilco",
+      "linea": "08"
+    },
+    {
+      "id": "STC0816",
+      "estacion": "Iztapalapa",
+      "linea": "08"
+    },
+    {
+      "id": "STC0817",
+      "estacion": "Cerro de la Estrella",
+      "linea": "08"
+    },
+    {
+      "id": "STC0818",
+      "estacion": "UAM-I",
+      "linea": "08"
+    },
+    {
+      "id": "STC0819",
+      "estacion": "Constitución de 1917",
+      "linea": "08"
+    },
+    {
+      "id": "STC0901",
+      "estacion": "Pantitlán",
+      "linea": "09"
+    },
+    {
+      "id": "STC0902",
+      "estacion": "Puebla",
+      "linea": "09"
+    },
+    {
+      "id": "STC0903",
+      "estacion": "Ciudad Deportiva",
+      "linea": "09"
+    },
+    {
+      "id": "STC0904",
+      "estacion": "Velódromo",
+      "linea": "09"
+    },
+    {
+      "id": "STC0905",
+      "estacion": "Mixhiuca",
+      "linea": "09"
+    },
+    {
+      "id": "STC0906",
+      "estacion": "Jamaica",
+      "linea": "09"
+    },
+    {
+      "id": "STC0907",
+      "estacion": "Chabacano",
+      "linea": "09"
+    },
+    {
+      "id": "STC0908",
+      "estacion": "Lázaro Cárdenas",
+      "linea": "09"
+    },
+    {
+      "id": "STC0909",
+      "estacion": "Centro Médico",
+      "linea": "09"
+    },
+    {
+      "id": "STC0910",
+      "estacion": "Chilpancingo",
+      "linea": "09"
+    },
+    {
+      "id": "STC0911",
+      "estacion": "Patriotismo",
+      "linea": "09"
+    },
+    {
+      "id": "STC0912",
+      "estacion": "Tacubaya",
+      "linea": "09"
+    },
+    {
+      "id": "STC1201",
+      "estacion": "Tláhuac",
+      "linea": "12"
+    },
+    {
+      "id": "STC1202",
+      "estacion": "Tlaltenco",
+      "linea": "12"
+    },
+    {
+      "id": "STC1203",
+      "estacion": "Zapotitlán",
+      "linea": "12"
+    },
+    {
+      "id": "STC1204",
+      "estacion": "Nopalera",
+      "linea": "12"
+    },
+    {
+      "id": "STC1205",
+      "estacion": "Olivos",
+      "linea": "12"
+    },
+    {
+      "id": "STC1206",
+      "estacion": "Tezonco",
+      "linea": "12"
+    },
+    {
+      "id": "STC1207",
+      "estacion": "Periferico Oriente",
+      "linea": "12"
+    },
+    {
+      "id": "STC1208",
+      "estacion": "Calle 11",
+      "linea": "12"
+    },
+    {
+      "id": "STC1209",
+      "estacion": "Lomas Estrella",
+      "linea": "12"
+    },
+    {
+      "id": "STC1210",
+      "estacion": "San Andres Tomatlán",
+      "linea": "12"
+    },
+    {
+      "id": "STC1211",
+      "estacion": "Culhuacán",
+      "linea": "12"
+    },
+    {
+      "id": "STC1212",
+      "estacion": "Atlalilco",
+      "linea": "12"
+    },
+    {
+      "id": "STC1213",
+      "estacion": "Mexicaltzingo",
+      "linea": "12"
+    },
+    {
+      "id": "STC1214",
+      "estacion": "Ermita",
+      "linea": "12"
+    },
+    {
+      "id": "STC1215",
+      "estacion": "Eje Central",
+      "linea": "12"
+    },
+    {
+      "id": "STC1216",
+      "estacion": "Parque de los Venados",
+      "linea": "12"
+    },
+    {
+      "id": "STC1217",
+      "estacion": "Zapata",
+      "linea": "12"
+    },
+    {
+      "id": "STC1218",
+      "estacion": "Hospital 20 de Noviembre",
+      "linea": "12"
+    },
+    {
+      "id": "STC1219",
+      "estacion": "Insurgentes Sur",
+      "linea": "12"
+    },
+    {
+      "id": "STC1220",
+      "estacion": "Mixcoac",
+      "linea": "12"
+    },
+    {
+      "id": "STCLA01",
+      "estacion": "Pantitlán",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA02",
+      "estacion": "Agrícola Oriental",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA03",
+      "estacion": "Canal de San Juan",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA04",
+      "estacion": "Tepalcates",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA05",
+      "estacion": "Guelatao",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA06",
+      "estacion": "Peñón Viejo",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA07",
+      "estacion": "Acatitla",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA08",
+      "estacion": "Santa Marta",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA09",
+      "estacion": "Los Reyes",
+      "linea": "A"
+    },
+    {
+      "id": "STCLA10",
+      "estacion": "La Paz",
+      "linea": "A"
+    },
+    {
+      "id": "STCLB01",
+      "estacion": "Buenavista",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB02",
+      "estacion": "Guerrero",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB03",
+      "estacion": "Garibaldi/Lagunilla",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB04",
+      "estacion": "Lagunilla",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB05",
+      "estacion": "Tepito",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB06",
+      "estacion": "Morelos",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB07",
+      "estacion": "San Lázaro",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB08",
+      "estacion": "Ricardo Flores Magón",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB09",
+      "estacion": "Romero Rubio",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB10",
+      "estacion": "Oceanía",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB11",
+      "estacion": "Deportivo Oceanía",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB12",
+      "estacion": "Bosque de Aragón",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB13",
+      "estacion": "Villa de Aragón",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB14",
+      "estacion": "Nezahualcóyotl",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB15",
+      "estacion": "Impulsora",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB16",
+      "estacion": "Río de los Remedios",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB17",
+      "estacion": "Múzquiz",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB18",
+      "estacion": "Ecatepec",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB19",
+      "estacion": "Olímpica",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB20",
+      "estacion": "Plaza Aragón",
+      "linea": "B"
+    },
+    {
+      "id": "STCLB21",
+      "estacion": "Ciudad Azteca",
+      "linea": "B"
+    }
+  ],
+  "adyacencia": {
+    "STC0101": [
+      {
+        "destino": "STC0102",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0513",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0901",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STCLA01",
+        "tiempo_seg": 780,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0102": [
+      {
+        "destino": "STC0101",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0103",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0103": [
+      {
+        "destino": "STC0102",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0104",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0104": [
+      {
+        "destino": "STC0103",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0105",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0105": [
+      {
+        "destino": "STC0104",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0106",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0106": [
+      {
+        "destino": "STC0105",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0107",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0107": [
+      {
+        "destino": "STC0106",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0108",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB07",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0108": [
+      {
+        "destino": "STC0107",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0109",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0404",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0109": [
+      {
+        "destino": "STC0108",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0110",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0110": [
+      {
+        "destino": "STC0109",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0111",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0214",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0111": [
+      {
+        "destino": "STC0110",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0112",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0112": [
+      {
+        "destino": "STC0111",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0113",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0804",
+        "tiempo_seg": 240,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0113": [
+      {
+        "destino": "STC0112",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0114",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0309",
+        "tiempo_seg": 240,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0114": [
+      {
+        "destino": "STC0113",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0115",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0115": [
+      {
+        "destino": "STC0114",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0116",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0116": [
+      {
+        "destino": "STC0115",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0117",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0117": [
+      {
+        "destino": "STC0116",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0118",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0118": [
+      {
+        "destino": "STC0117",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0119",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0119": [
+      {
+        "destino": "STC0118",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0120",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0710",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0912",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0120": [
+      {
+        "destino": "STC0119",
+        "tiempo_seg": 105,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0201": [
+      {
+        "destino": "STC0202",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0202": [
+      {
+        "destino": "STC0201",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0203",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0203": [
+      {
+        "destino": "STC0202",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0204",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0705",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0204": [
+      {
+        "destino": "STC0203",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0205",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0205": [
+      {
+        "destino": "STC0204",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0206",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0206": [
+      {
+        "destino": "STC0205",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0207",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0207": [
+      {
+        "destino": "STC0206",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0208",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0208": [
+      {
+        "destino": "STC0207",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0209",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0209": [
+      {
+        "destino": "STC0208",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0210",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0210": [
+      {
+        "destino": "STC0209",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0211",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0307",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0211": [
+      {
+        "destino": "STC0210",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0212",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0802",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0212": [
+      {
+        "destino": "STC0211",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0213",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0213": [
+      {
+        "destino": "STC0212",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0214",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0214": [
+      {
+        "destino": "STC0213",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0215",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0110",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0215": [
+      {
+        "destino": "STC0214",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0216",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0216": [
+      {
+        "destino": "STC0215",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0217",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0807",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0907",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0217": [
+      {
+        "destino": "STC0216",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0218",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0218": [
+      {
+        "destino": "STC0217",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0219",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0219": [
+      {
+        "destino": "STC0218",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0220",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0220": [
+      {
+        "destino": "STC0219",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0221",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0221": [
+      {
+        "destino": "STC0220",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0222",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0222": [
+      {
+        "destino": "STC0221",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0223",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1214",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0223": [
+      {
+        "destino": "STC0222",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0224",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0224": [
+      {
+        "destino": "STC0223",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0301": [
+      {
+        "destino": "STC0302",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0302": [
+      {
+        "destino": "STC0301",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0303",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0609",
+        "tiempo_seg": 120,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0303": [
+      {
+        "destino": "STC0302",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0304",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0304": [
+      {
+        "destino": "STC0303",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0305",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0504",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0305": [
+      {
+        "destino": "STC0304",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0306",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0306": [
+      {
+        "destino": "STC0305",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0307",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB02",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0307": [
+      {
+        "destino": "STC0306",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0308",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0210",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0308": [
+      {
+        "destino": "STC0307",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0309",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0309": [
+      {
+        "destino": "STC0308",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0310",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0113",
+        "tiempo_seg": 240,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0310": [
+      {
+        "destino": "STC0309",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0311",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0311": [
+      {
+        "destino": "STC0310",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0312",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0312": [
+      {
+        "destino": "STC0311",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0313",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0909",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0313": [
+      {
+        "destino": "STC0312",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0314",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0314": [
+      {
+        "destino": "STC0313",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0315",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0315": [
+      {
+        "destino": "STC0314",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0316",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0316": [
+      {
+        "destino": "STC0315",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0317",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1217",
+        "tiempo_seg": 360,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0317": [
+      {
+        "destino": "STC0316",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0318",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0318": [
+      {
+        "destino": "STC0317",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0319",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0319": [
+      {
+        "destino": "STC0318",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0320",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0320": [
+      {
+        "destino": "STC0319",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0321",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0321": [
+      {
+        "destino": "STC0320",
+        "tiempo_seg": 90,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0401": [
+      {
+        "destino": "STC0402",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0809",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0402": [
+      {
+        "destino": "STC0401",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0403",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0906",
+        "tiempo_seg": 480,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0403": [
+      {
+        "destino": "STC0402",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0404",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0404": [
+      {
+        "destino": "STC0403",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0405",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0108",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0405": [
+      {
+        "destino": "STC0404",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0406",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB06",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0406": [
+      {
+        "destino": "STC0405",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0407",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0407": [
+      {
+        "destino": "STC0406",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0408",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0507",
+        "tiempo_seg": 720,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0408": [
+      {
+        "destino": "STC0407",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0409",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0409": [
+      {
+        "destino": "STC0408",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0410",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0410": [
+      {
+        "destino": "STC0409",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0611",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0501": [
+      {
+        "destino": "STC0502",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0502": [
+      {
+        "destino": "STC0501",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0503",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0607",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0503": [
+      {
+        "destino": "STC0502",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0504",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0504": [
+      {
+        "destino": "STC0503",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0505",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0304",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0505": [
+      {
+        "destino": "STC0504",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0506",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0506": [
+      {
+        "destino": "STC0505",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0507",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0507": [
+      {
+        "destino": "STC0506",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0508",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0407",
+        "tiempo_seg": 720,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0508": [
+      {
+        "destino": "STC0507",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0509",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0509": [
+      {
+        "destino": "STC0508",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0510",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0510": [
+      {
+        "destino": "STC0509",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0511",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB10",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0511": [
+      {
+        "destino": "STC0510",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0512",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0512": [
+      {
+        "destino": "STC0511",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0513",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0513": [
+      {
+        "destino": "STC0512",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0101",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0901",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STCLA01",
+        "tiempo_seg": 720,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0601": [
+      {
+        "destino": "STC0602",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0701",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0602": [
+      {
+        "destino": "STC0601",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0603",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0603": [
+      {
+        "destino": "STC0602",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0604",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0604": [
+      {
+        "destino": "STC0603",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0605",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0605": [
+      {
+        "destino": "STC0604",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0606",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0606": [
+      {
+        "destino": "STC0605",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0607",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0607": [
+      {
+        "destino": "STC0606",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0608",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0502",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0608": [
+      {
+        "destino": "STC0607",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0609",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0609": [
+      {
+        "destino": "STC0608",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0610",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0302",
+        "tiempo_seg": 120,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0610": [
+      {
+        "destino": "STC0609",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0611",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0611": [
+      {
+        "destino": "STC0610",
+        "tiempo_seg": 140,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0410",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0701": [
+      {
+        "destino": "STC0702",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0601",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0702": [
+      {
+        "destino": "STC0701",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0703",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0703": [
+      {
+        "destino": "STC0702",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0704",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0704": [
+      {
+        "destino": "STC0703",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0705",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0705": [
+      {
+        "destino": "STC0704",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0706",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0203",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0706": [
+      {
+        "destino": "STC0705",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0707",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0707": [
+      {
+        "destino": "STC0706",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0708",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0708": [
+      {
+        "destino": "STC0707",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0709",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0709": [
+      {
+        "destino": "STC0708",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0710",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0710": [
+      {
+        "destino": "STC0709",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0711",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0119",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0912",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0711": [
+      {
+        "destino": "STC0710",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0712",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0712": [
+      {
+        "destino": "STC0711",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0713",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0713": [
+      {
+        "destino": "STC0712",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0714",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1220",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0714": [
+      {
+        "destino": "STC0713",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0801": [
+      {
+        "destino": "STC0802",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB03",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0802": [
+      {
+        "destino": "STC0801",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0803",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0211",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0803": [
+      {
+        "destino": "STC0802",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0804",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0804": [
+      {
+        "destino": "STC0803",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0805",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0112",
+        "tiempo_seg": 240,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0805": [
+      {
+        "destino": "STC0804",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0806",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0806": [
+      {
+        "destino": "STC0805",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0807",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0807": [
+      {
+        "destino": "STC0806",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0808",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0216",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0907",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0808": [
+      {
+        "destino": "STC0807",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0809",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0809": [
+      {
+        "destino": "STC0808",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0810",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0401",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0810": [
+      {
+        "destino": "STC0809",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0811",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0811": [
+      {
+        "destino": "STC0810",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0812",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0812": [
+      {
+        "destino": "STC0811",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0813",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0813": [
+      {
+        "destino": "STC0812",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0814",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0814": [
+      {
+        "destino": "STC0813",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0815",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0815": [
+      {
+        "destino": "STC0814",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0816",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1212",
+        "tiempo_seg": 1200,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0816": [
+      {
+        "destino": "STC0815",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0817",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0817": [
+      {
+        "destino": "STC0816",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0818",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0818": [
+      {
+        "destino": "STC0817",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0819",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0819": [
+      {
+        "destino": "STC0818",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0901": [
+      {
+        "destino": "STC0902",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0101",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0513",
+        "tiempo_seg": 900,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STCLA01",
+        "tiempo_seg": 120,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0902": [
+      {
+        "destino": "STC0901",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0903",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0903": [
+      {
+        "destino": "STC0902",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0904",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0904": [
+      {
+        "destino": "STC0903",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0905",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0905": [
+      {
+        "destino": "STC0904",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0906",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0906": [
+      {
+        "destino": "STC0905",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0907",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0402",
+        "tiempo_seg": 480,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0907": [
+      {
+        "destino": "STC0906",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0908",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0216",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0807",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0908": [
+      {
+        "destino": "STC0907",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0909",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0909": [
+      {
+        "destino": "STC0908",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0910",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0312",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC0910": [
+      {
+        "destino": "STC0909",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0911",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0911": [
+      {
+        "destino": "STC0910",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0912",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC0912": [
+      {
+        "destino": "STC0911",
+        "tiempo_seg": 180,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0119",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0710",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC1201": [
+      {
+        "destino": "STC1202",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1202": [
+      {
+        "destino": "STC1201",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1203",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1203": [
+      {
+        "destino": "STC1202",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1204",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1204": [
+      {
+        "destino": "STC1203",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1205",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1205": [
+      {
+        "destino": "STC1204",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1206",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1206": [
+      {
+        "destino": "STC1205",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1207",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1207": [
+      {
+        "destino": "STC1206",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1208",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1208": [
+      {
+        "destino": "STC1207",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1209",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1209": [
+      {
+        "destino": "STC1208",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1210",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1210": [
+      {
+        "destino": "STC1209",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1211",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1211": [
+      {
+        "destino": "STC1210",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1212",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1212": [
+      {
+        "destino": "STC1211",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1213",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0815",
+        "tiempo_seg": 1200,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC1213": [
+      {
+        "destino": "STC1212",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1214",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1214": [
+      {
+        "destino": "STC1213",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1215",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0222",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC1215": [
+      {
+        "destino": "STC1214",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1216",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1216": [
+      {
+        "destino": "STC1215",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1217",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1217": [
+      {
+        "destino": "STC1216",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1218",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0316",
+        "tiempo_seg": 360,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STC1218": [
+      {
+        "destino": "STC1217",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1219",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1219": [
+      {
+        "destino": "STC1218",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC1220",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STC1220": [
+      {
+        "destino": "STC1219",
+        "tiempo_seg": 150,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0713",
+        "tiempo_seg": 300,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLA01": [
+      {
+        "destino": "STCLA02",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0101",
+        "tiempo_seg": 780,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0513",
+        "tiempo_seg": 720,
+        "tipo": "TRANSBORDO"
+      },
+      {
+        "destino": "STC0901",
+        "tiempo_seg": 120,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLA02": [
+      {
+        "destino": "STCLA01",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA03",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA03": [
+      {
+        "destino": "STCLA02",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA04",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA04": [
+      {
+        "destino": "STCLA03",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA05",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA05": [
+      {
+        "destino": "STCLA04",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA06",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA06": [
+      {
+        "destino": "STCLA05",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA07",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA07": [
+      {
+        "destino": "STCLA06",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA08",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA08": [
+      {
+        "destino": "STCLA07",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA09",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA09": [
+      {
+        "destino": "STCLA08",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLA10",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLA10": [
+      {
+        "destino": "STCLA09",
+        "tiempo_seg": 210,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB01": [
+      {
+        "destino": "STCLB02",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB02": [
+      {
+        "destino": "STCLB01",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB03",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0306",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLB03": [
+      {
+        "destino": "STCLB02",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB04",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0801",
+        "tiempo_seg": 180,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLB04": [
+      {
+        "destino": "STCLB03",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB05",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB05": [
+      {
+        "destino": "STCLB04",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB06",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB06": [
+      {
+        "destino": "STCLB05",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB07",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0405",
+        "tiempo_seg": 420,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLB07": [
+      {
+        "destino": "STCLB06",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB08",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0107",
+        "tiempo_seg": 600,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLB08": [
+      {
+        "destino": "STCLB07",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB09",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB09": [
+      {
+        "destino": "STCLB08",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB10",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB10": [
+      {
+        "destino": "STCLB09",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB11",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STC0510",
+        "tiempo_seg": 60,
+        "tipo": "TRANSBORDO"
+      }
+    ],
+    "STCLB11": [
+      {
+        "destino": "STCLB10",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB12",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB12": [
+      {
+        "destino": "STCLB11",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB13",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB13": [
+      {
+        "destino": "STCLB12",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB14",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB14": [
+      {
+        "destino": "STCLB13",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB15",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB15": [
+      {
+        "destino": "STCLB14",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB16",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB16": [
+      {
+        "destino": "STCLB15",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB17",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB17": [
+      {
+        "destino": "STCLB16",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB18",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB18": [
+      {
+        "destino": "STCLB17",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB19",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB19": [
+      {
+        "destino": "STCLB18",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB20",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB20": [
+      {
+        "destino": "STCLB19",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      },
+      {
+        "destino": "STCLB21",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ],
+    "STCLB21": [
+      {
+        "destino": "STCLB20",
+        "tiempo_seg": 120,
+        "tipo": "RECORRIDO"
+      }
+    ]
+  }
+}
